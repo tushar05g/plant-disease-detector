@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+
+# Datasets (never push raw data)
+dataset/
+data/
+*.zip
+
+# Models (large binaries handled separately)
+*.pt
+*.pth
+*.onnx
+
+# OS
+.DS_Store
